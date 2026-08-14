@@ -1,0 +1,28 @@
+# MacOS
+*.DS_Store
+
+# Environment files
+.env
+
+# Vscode files
+.vscode
+
+# Python virtual environment
+.venv
+
+# All pycache files
+*.pyc
+
+# All .json files
+*.json
+
+# All picture files
+*.png
+*.PNG
+*.Png
+*.jpg
+*.JPG
+*.Jpg
+*.gif
+*.GIF
+*.Gif

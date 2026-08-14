@@ -1,0 +1,4 @@
+# SlackEmojiMover
+Use these scripts to download all emojies from an old Slack workspace to a new one. The upload function utilizes scraping with Selenium and may need modifications if Slack's web UI changes.
+- ***download_and_upload_ui.py*** – Downloads all existing emojies from a specified worksapace and returns result in JSON. Uploads the list to the new workspace. Download anc upload requires API-tokens and scopes from and app connected to the respectives workspaces.
+-  ***compare_emoji.py*** – Downloads all emojies from the new workspace in a JSON and compares this with the JSON containing download emojies from the old workspace. This will return all emojies not uploaded to the new workspace.
